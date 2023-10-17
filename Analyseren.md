@@ -1,15 +1,12 @@
 Bij de analysefase is het de bedoeling dat je goed analyseert wat de bedoeling is van de opdracht. We begonnen met het kiezen van een project. De opdracht die wij hadden gekozen was die van Crossmarx. Daarna ging ik gelijk de opdracht bekijken op Github. 
 
-# Hierbij de opdrachtbeschrijving: 
+# Opdrachtbeschrijving: 
 
 Ontwerp een webapplicatie waarmee een relatief klein bedrijf (tot ongeveer 100 man personeel) op een makkelijke, leuke manier geholpen wordt om zijn eigen handprint en footprint inzichtelijk te maken. De feitelijke situatie moet zo goed mogelijk worden gevisualiseerd.
 
 Er komt steeds meer Europese wetgeving die grote bedrijven verplicht om (jaarlijks) te rapporteren over de handprint en footprint. Maar kleinere bedrijven hoeven dat nog niet te doen. Het is ook best veel werk om alles te meten en in te vullen. Daarom is de opdracht om een web-applicatie te maken die dit makkelijk maakt.
 
-Notes 📓 :
-
-
-**Debriefing:**
+# Debriefing:
 Bij de analysefase was het ook de bedoeling dat we een debriefing zouden maken. Het punt hiervan was om ervoor te zorgen dat we de opdracht goed begrepen. Hierbij de mail die ik had gestuurd naar Michel Vogler:
 
 Betreft: Debriefing Handprint-Footprint
